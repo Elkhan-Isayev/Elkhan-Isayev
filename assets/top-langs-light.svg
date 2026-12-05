@@ -13,13 +13,13 @@
 <clipPath id="bar"><rect x="25" y="58" width="445" height="8" rx="4"/></clipPath>
 <rect x="25" y="58" width="445" height="8" rx="4" fill="#eaeef2"/>
 <g clip-path="url(#bar)">
-<rect x="25.00" y="58" width="358.63" height="8" fill="#3178c6"/>
-<rect x="383.13" y="58" width="43.95" height="8" fill="#f1e05a"/>
-<rect x="426.59" y="58" width="16.96" height="8" fill="#355570"/>
-<rect x="443.05" y="58" width="9.83" height="8" fill="#3572A5"/>
-<rect x="452.37" y="58" width="7.60" height="8" fill="#b07219"/>
-<rect x="459.47" y="58" width="7.12" height="8" fill="#ff5a03"/>
-<rect x="466.09" y="58" width="4.06" height="8" fill="#7355dd"/>
+<rect x="25.00" y="58" width="358.78" height="8" fill="#3178c6"/>
+<rect x="383.28" y="58" width="43.90" height="8" fill="#f1e05a"/>
+<rect x="426.69" y="58" width="16.92" height="8" fill="#355570"/>
+<rect x="443.11" y="58" width="9.81" height="8" fill="#3572A5"/>
+<rect x="452.42" y="58" width="7.58" height="8" fill="#b07219"/>
+<rect x="459.50" y="58" width="7.10" height="8" fill="#ff5a03"/>
+<rect x="466.10" y="58" width="4.05" height="8" fill="#7355dd"/>
 <rect x="469.65" y="58" width="0.85" height="8" fill="#f34b7d"/>
 </g>
 <circle cx="30.0" cy="92" r="5" fill="#3178c6"/><text x="43.0" y="96" class="label">TypeScript</text><text x="227.5" y="96" class="muted" text-anchor="end">80.5%</text>
